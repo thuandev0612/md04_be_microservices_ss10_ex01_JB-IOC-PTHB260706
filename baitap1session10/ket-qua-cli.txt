@@ -1,0 +1,14 @@
+kafka-topics --bootstrap-server 127.0.0.1:9092 --list
+medicine-price-updates
+medicine-stock-events
+pharmacy-notifications
+kafka-topics --bootstrap-server 127.0.0.1:9092 --describe --exclude-internal
+Topic: pharmacy-notifications	TopicId: EEPCDr4CQy2MNSqKS8AkrQ	PartitionCount: 2	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: pharmacy-notifications	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+	Topic: pharmacy-notifications	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: medicine-price-updates	TopicId: 2DiCPPaGTPGDb3efL9IbNQ	PartitionCount: 1	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: medicine-price-updates	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: medicine-stock-events	TopicId: 0KT4PAB4Tdufb48vMRBxuQ	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: medicine-stock-events	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+	Topic: medicine-stock-events	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+	Topic: medicine-stock-events	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
